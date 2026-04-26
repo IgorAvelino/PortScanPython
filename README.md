@@ -49,7 +49,7 @@ pip install pythonping
 Clone or download the repository and enter the directory:
 
 ```bash
-git clone https://github.com/your-user/amaterasu.git
+git clone https://github.com/IgorAvelino/PortScanPython.git
 cd amaterasu
 ```
 
